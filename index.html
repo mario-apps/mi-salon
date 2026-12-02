@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c2185b">
+  <meta name="description" content="Agenda de citas para salón de belleza">
+  <title>Mi Salón</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-logo" id="brandLogo">✂️</span>
+      <div>
+        <h1 id="salonName">Mi Salón</h1>
+        <p id="todayLabel" class="sub"></p>
+      </div>
+    </div>
+    <button class="icon-btn" id="bellBtn" title="Avisos">🔔</button>
+  </header>
+
+  <main id="view"></main>
+
+  <button class="fab" id="fab" aria-label="Nueva cita">＋</button>
+
+  <nav class="bottom-nav">
+    <button data-tab="hoy" class="active"><span>🏠</span>Hoy</button>
+    <button data-tab="agenda"><span>📅</span>Agenda</button>
+    <button data-tab="clientes"><span>👩</span>Clientes</button>
+    <button data-tab="servicios"><span>💅</span>Servicios</button>
+    <button data-tab="ajustes"><span>⚙️</span>Ajustes</button>
+  </nav>
+
+  <div class="sheet-backdrop" id="backdrop"></div>
+  <section class="sheet" id="sheet" aria-modal="true" role="dialog"></section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
